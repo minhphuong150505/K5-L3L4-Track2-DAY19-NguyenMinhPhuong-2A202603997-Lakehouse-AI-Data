@@ -6,7 +6,7 @@
 - MSSV: 2A202603997
 - Lớp: H201
 - Repo bài nộp: [K5-L3L4-Track2-DAY19-NguyenMinhPhuong-2A202603997-Lakehouse-AI-Data](https://github.com/minhphuong150505/K5-L3L4-Track2-DAY19-NguyenMinhPhuong-2A202603997-Lakehouse-AI-Data)
-- Commit được nộp: [Điền mã commit sau khi chốt bài]
+- Commit được nộp: `e8a32b966e74027bedc3460b4180bb10e96b073c`
 - Môi trường chuẩn bị: Python 3.12.3, Ubuntu 24.04.4 LTS, NumPy 2.0.2, pytest 8.4.2. Cập nhật nếu bạn dùng môi trường khác để chạy bài.
 
 ## 2. Tóm tắt cách làm
